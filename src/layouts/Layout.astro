@@ -13,7 +13,7 @@ const {
 	description = 'Гайд по ведению ИП на упрощённой системе налогообложения в Казахстане. Налоги, регистрация, банки, FAQ для фрилансеров и разработчиков на удалёнке.',
 } = Astro.props;
 
-const siteUrl = Astro.site?.origin ?? 'https://kazakhstanda.github.io';
+const siteUrl = Astro.site?.origin ?? 'https://qazaqtaxcheatsheet.fyi';
 const canonicalUrl = `${siteUrl}${Astro.url.pathname}`;
 const siteName = 'Qazaq Tax Cheatsheet';
 const isHome = Astro.url.pathname === withBase('/');
@@ -43,10 +43,10 @@ const fullTitle = isHome ? title : `${title} | ${siteName}`;
 		<meta name="keywords" content="ИП, упрощенка, УСН, Казахстан, налоги, регистрация, форма 910, валютный контроль, разработчик, удаленка, фриланс, ОСМС, ОПВ, ИПН, МЗП, Kazakhstan, tax, IP, simplified taxation" />
 		<meta name="robots" content="index, follow" />
 		<link rel="canonical" href={canonicalUrl} />
-		<link rel="api-catalog" href="https://qazaqtaxcheatsheet.fyi/.well-known/api-catalog" />
-		<link rel="service-desc" href="https://qazaqtaxcheatsheet.fyi/api/openapi.json" type="application/openapi+json" />
-		<link rel="service-doc" href="https://qazaqtaxcheatsheet.fyi/docs/api" />
-		<link rel="status" href="https://qazaqtaxcheatsheet.fyi/api/status" />
+		<link rel="api-catalog" href="/.well-known/api-catalog" />
+		<link rel="service-desc" href="/api/openapi.json" type="application/openapi+json" />
+		<link rel="service-doc" href="/docs/api" />
+		<link rel="status" href="/api/status" />
 
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content={fullTitle} />
